@@ -1,0 +1,19 @@
+{
+  "name": "Paw Patrol 3D Pinball",
+  "short_name": "Paw Pinball",
+  "description": "3D Adventure Bay Rescue Pinball for kids and parents!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#093a7a",
+  "theme_color": "#0b66c3",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
